@@ -356,3 +356,13 @@ footer h2 {
         gap: 15px;
     }
 }
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+body {
+    margin: 0;
+    overflow-x: hidden;
+}
